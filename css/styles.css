@@ -7,13 +7,49 @@ body {
 
 ul, ol {
     list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+    margin: 0;
 }
 
 a {
     text-decoration: none;
 }
 
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.container {
+    max-width: 1158px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+.section {
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
 /* Header */
+
+.page-header {
+    border-bottom: 1px solid #e7e9fc;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+}
 
 .logo {
     font-family: "Raleway", sans-serif;
@@ -25,11 +61,24 @@ a {
     color: #4d5ae5;
 }
 
+.header-logo {
+    padding: 24px 0;
+    margin-right: 76px;
+}
+
 .header-logo .logo-part {
     color: #2e2f42;
 }
 
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
 .nav-link {
+    display: block;
+    padding: 24px 0;
     font-weight: 500;
     font-size: 16px;
     line-height: 1.5;
@@ -46,9 +95,18 @@ a {
 
 .contacts {
     font-style: normal;
+    margin-left: auto;
+}
+
+.contacts-list {
+    display: flex;
+    align-items: center;
+    gap: 40px;
 }
 
 .contacts-link {
+    display: block;
+    padding: 24px 0;
     font-size: 16px;
     line-height: 1.5;
     letter-spacing: 0.02em;
@@ -61,13 +119,22 @@ a {
     background-color: #2e2f42;
 }
 
+.hero-container {
+    padding: 188px 0;
+    margin: 0 auto;
+}
+
 .hero-title {
     font-weight: 700;
     font-size: 56px;
     line-height: 1.07;
     letter-spacing: 0.02em;
     text-align: center;
+    margin-bottom: 48px;
+    margin-left: auto;
+    margin-right: auto;
     color: #fff;
+    max-width: 496px;
 }
 
 .hero-button {
@@ -78,7 +145,14 @@ a {
     line-height: 1.5;
     letter-spacing: 0.04em;
     color: #fff;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
     cursor: pointer;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 4px;
+    width: 169px;
+    height: 56px;
 }
 
 .hero-button:hover,
@@ -88,8 +162,23 @@ a {
 
 /* Section 1 */
 
-.page-advanteges-title {
-    color: #fff
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    border: 0;
+    padding: 0;
+    white-space: nowrap;
+    clip-path: inset(100%);
+    clip: rect(0 0 0 0);
+    overflow: hidden;
+}
+
+.advanteges-list {
+    display: flex;
+    align-items: center;
+    gap: 24px;
 }
 
 .advanteges-title {
@@ -98,6 +187,7 @@ a {
     line-height: 1.2;
     letter-spacing: 0.02em;
     color: #2e2f42;
+    margin-bottom: 8px;
 }
 
 .advanteges-article {
@@ -105,6 +195,10 @@ a {
     line-height: 1.5;
     letter-spacing: 0.02em;
     color: #434455;
+}
+
+.advanteges-list-item {
+    width: calc((100% - 72px) / 4);
 }
 
 /* Section 2 */
@@ -121,10 +215,19 @@ a {
     text-align: center;
     text-transform: capitalize;
     color: #2e2f42;
+    margin-bottom: 72px;
+}
+
+.ourteam-list {
+    display: flex;
+    align-items: center;
+    gap: 24px;
 }
 
 .ourteam-list-item {
     background: #fff;
+    width: calc((100% - 72px) / 4);
+    border-radius: 0 0 4px 4px;
 }
 
 
@@ -134,6 +237,7 @@ a {
     line-height: 1.2;
     letter-spacing: 0.02em;
     color: #2e2f42;
+    margin-bottom: 8px;
 }
 
 .ourteam-position {
@@ -141,6 +245,12 @@ a {
     line-height: 1.5;
     letter-spacing: 0.02em;
     color: #434455;
+}
+
+.container-person {
+    text-align: center;
+    padding: 32px 16px;
+    margin: 0 auto;
 }
 
 /* Section 3 */
@@ -153,6 +263,28 @@ a {
     text-align: center;
     text-transform: capitalize;
     color: #2e2f42;
+    margin-bottom: 72px;
+}
+
+.portfolio-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    gap: 48px 24px;
+}
+
+.portfolio-list-item {
+    border-bottom: 1px solid #e7e9fc;
+    width: calc((100% - 48px) / 3);
+}
+
+.container-portfolio {
+    padding-top: 32px;
+    padding-left: 16px;
+    padding-bottom: 32px;
+    border-left: 1px solid #e7e9fc;
+    border-right: 1px solid #e7e9fc;
+
 }
 
 .portfolio-name {
@@ -161,6 +293,7 @@ a {
     line-height: 1.2;
     letter-spacing: 0.02em;
     color: #2e2f42;
+    margin-bottom: 8px;
 }
 
 .portfolio-position {
@@ -176,6 +309,11 @@ a {
     background-color: #2e2f42;
 }
 
+.page-footer-container {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
 .footer-logo .logo-part {
     color: #f4f4fd;
 }
@@ -185,4 +323,10 @@ a {
     line-height: 1.5;
     letter-spacing: 0.02em;
     color: #f4f4fd;
+    max-width: 264px;
+}
+
+.footer-logo {
+    display: inline-block;
+    margin-bottom: 16px;
 }
